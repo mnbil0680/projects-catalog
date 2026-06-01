@@ -1,0 +1,20 @@
+{
+  "pdfTemplates": [
+    {
+      "id": "technical-portfolio",
+      "name": "Technical Portfolio",
+      "width": "210mm",
+      "height": "297mm",
+      "orientation": "portrait",
+      "sections": ["cover", "tableOfContents", "executiveSummary", "categories", "technologies", "contact"]
+    },
+    {
+      "id": "agency-catalog",
+      "name": "Agency Catalog",
+      "width": "297mm",
+      "height": "210mm",
+      "orientation": "landscape",
+      "sections": ["cover", "categories", "projectDetails", "contact"]
+    }
+  ]
+}

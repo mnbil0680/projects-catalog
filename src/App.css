@@ -1,0 +1,195 @@
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+.hero-card,
+.card,
+.chart-card,
+.stat-card {
+  background: var(--cards);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-card {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--primary) 30%, transparent);
+  color: var(--text);
+}
+
+.controls-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.controls-grid label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.controls-grid select,
+.controls-grid button,
+.filters-grid select,
+.filters-grid input {
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  background: color-mix(in srgb, var(--background) 80%, var(--cards));
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.controls-grid button {
+  background: var(--primary);
+  border: none;
+  cursor: pointer;
+}
+
+.card-grid {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.stat-card {
+  padding: 18px;
+}
+
+.stat-card h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.stat-card strong {
+  font-size: 28px;
+}
+
+.charts-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.chart-card {
+  padding: 18px;
+}
+
+.filters-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.card {
+  padding: 18px;
+}
+
+.project-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.project-list button {
+  width: 100%;
+  border: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+  background: color-mix(in srgb, var(--background) 85%, var(--cards));
+  color: var(--text);
+  border-radius: 10px;
+  text-align: left;
+  padding: 10px;
+  display: grid;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.project-list span {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.project-details img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.pill-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill-row span,
+.links-row a {
+  background: color-mix(in srgb, var(--secondary) 24%, transparent);
+  color: var(--text);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.links-row a {
+  text-decoration: none;
+}
+
+.bottom-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stacked-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.stacked-list li {
+  display: flex;
+  justify-content: space-between;
+  background: color-mix(in srgb, var(--background) 85%, var(--cards));
+  border-radius: 10px;
+  padding: 10px;
+}
+
+@media (max-width: 1100px) {
+  .hero-card,
+  .content-grid,
+  .charts-grid,
+  .stats-grid,
+  .filters-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
