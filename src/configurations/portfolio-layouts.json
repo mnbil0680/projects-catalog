@@ -1,0 +1,22 @@
+{
+  "templates": [
+    {
+      "id": "modern-developer",
+      "name": "Modern Developer",
+      "header": { "enabled": true, "layout": "sticky" },
+      "hero": { "enabled": true, "layout": "split" },
+      "cards": { "enabled": true, "layout": "grid" },
+      "projectDetails": { "enabled": true, "layout": "tabs" },
+      "footer": { "enabled": true, "layout": "contact-focused" }
+    },
+    {
+      "id": "agency-showcase",
+      "name": "Agency Showcase",
+      "header": { "enabled": true, "layout": "clean" },
+      "hero": { "enabled": true, "layout": "immersive" },
+      "cards": { "enabled": true, "layout": "masonry" },
+      "projectDetails": { "enabled": true, "layout": "story" },
+      "footer": { "enabled": true, "layout": "wide" }
+    }
+  ]
+}

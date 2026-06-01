@@ -1,0 +1,21 @@
+{
+  "technologies": [
+    { "name": "React", "type": "Frontend" },
+    { "name": "Angular", "type": "Frontend" },
+    { "name": "Vue", "type": "Frontend" },
+    { "name": "TypeScript", "type": "Language" },
+    { "name": "Node.js", "type": "Backend" },
+    { "name": "Express.js", "type": "Backend" },
+    { "name": "ASP.NET Core", "type": "Backend" },
+    { "name": "FastAPI", "type": "Backend" },
+    { "name": "PostgreSQL", "type": "Database" },
+    { "name": "MongoDB", "type": "Database" },
+    { "name": "Docker", "type": "DevOps" },
+    { "name": "Kubernetes", "type": "DevOps" },
+    { "name": "AWS", "type": "Cloud" },
+    { "name": "Azure", "type": "Cloud" },
+    { "name": "GitHub Actions", "type": "DevOps" },
+    { "name": "Linux", "type": "Platform" },
+    { "name": "Burp Suite", "type": "Cybersecurity" }
+  ]
+}

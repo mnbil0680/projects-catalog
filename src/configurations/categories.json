@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "id": "landing-pages",
+      "name": "Landing Pages",
+      "icon": "LayoutTemplate",
+      "color": "#7C3AED"
+    },
+    {
+      "id": "frontend",
+      "name": "Front-End Projects",
+      "icon": "Monitor",
+      "children": [
+        { "id": "react", "name": "React Projects" },
+        { "id": "angular", "name": "Angular Projects" },
+        { "id": "vue", "name": "Vue Projects" }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend Projects",
+      "icon": "Server"
+    },
+    {
+      "id": "fullstack",
+      "name": "Full-Stack Projects",
+      "icon": "Layers"
+    },
+    {
+      "id": "devops",
+      "name": "DevOps Projects",
+      "icon": "Cog"
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile Applications",
+      "icon": "Smartphone"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity Projects",
+      "icon": "Shield"
+    }
+  ]
+}
